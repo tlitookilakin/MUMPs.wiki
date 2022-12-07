@@ -14,19 +14,21 @@ Allows combining multiple actions together in one tile. Each action is separated
 TODO
 ## TextBubble
 Displays a speech bubble in the world. Can have multiple "pages" separated by `/`s, and will cycle to the next one each time the action is used.
-## LocalWarp
+## LocalWarp*
 Warps the player to another position in the same location.
 |Field|Purpose|
 |-----|-------|
 |int x|The x coordinate of the target tile                 |
 |int y|The y coordinate of the target tile                 |
 |bool fade|If present, fades in and out like a normal warp.|
-## Play Sound
+## Play Sound*
 Plays a sound. the value is the name of the sound to play.
-## Quick Warp
+## Quick Warp*
 Warp somewhere with no fade transition.
 |Field|Purpose|
 |-----|-------|
 |string name|The name of the target location.              |
 |int x|The x coordinate of the target tile                 |
 |int y|The y coordinate of the target tile                 |
+
+* Also available as a `TouchAction`
