@@ -8,7 +8,7 @@ Displays an image to the user, with options for animation and more.
 |Field|Purpose|
 |-----|-------|
 |Path|The game asset path for the AnimatedImage asset to display|
-## Multi
+## Multi*
 Allows combining multiple actions together in one tile. Each action is separated with a `|`. Supports modded actions.
 ## Repair
 TODO
