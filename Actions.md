@@ -31,4 +31,4 @@ Warp somewhere with no fade transition.
 |int x|The x coordinate of the target tile                 |
 |int y|The y coordinate of the target tile                 |
 
-* Also available as a `TouchAction`
+\*Also available as a `TouchAction`
