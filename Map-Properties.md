@@ -18,8 +18,6 @@
 
 ## Lighting Override
 
-## Stumps
-
 ## Giant Crops
 
 ## Entry Mail
