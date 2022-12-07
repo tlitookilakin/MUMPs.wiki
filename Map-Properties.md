@@ -1,19 +1,19 @@
-##Fishing Areas
+## Fishing Areas
 
-##Crab Pot Areas
+## Crab Pot Areas
 
-##Music Areas
+## Music Areas
 
-##Camera Areas
+## Camera Areas
 
-##Fog
+## Fog
 
-##Butterflies
+## Butterflies
 
-##Birds
+## Birds
 
-##Move Warps
+## Move Warps
 
-##Seasonal Tiles
+## Seasonal Tiles
 
-##Lighting Override
+## Lighting Override
