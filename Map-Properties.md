@@ -21,3 +21,5 @@
 ## Giant Crops
 
 ## Entry Mail
+
+## Map Border
