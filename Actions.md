@@ -21,7 +21,7 @@ Warps the player to another position in the same location.
 |int x|The x coordinate of the target tile                 |
 |int y|The y coordinate of the target tile                 |
 |bool fade|If present, fades in and out like a normal warp.|
-## Play Sound*
+## PlaySound*
 Plays a sound. the value is the name of the sound to play.
 ## Quick Warp*
 Warp somewhere with no fade transition.
